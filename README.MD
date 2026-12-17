@@ -34,3 +34,4 @@ document.querySelectorAll()
 
 # -----------4TH DAY-----------------
 #REPRISOTORY ADD AND COMMIT
+#connetion in html
